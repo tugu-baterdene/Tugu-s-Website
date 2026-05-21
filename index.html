@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tugu's personal portfolio showcasing software projects, technical skills, and contact links."
+    />
+    <title>Tugu | Software Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-elevated="false">
+      <a class="brand" href="#top" aria-label="Tugu home">
+        <span class="brand-mark">T</span>
+        <span>Tugu</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Tugu portfolio introduction">
+        <img class="hero-image" src="assets/portfolio.png" alt="" aria-hidden="true" />
+        <div class="hero-content">
+          <p class="eyebrow">Software developer portfolio</p>
+          <h1>Tugu</h1>
+          <p class="hero-summary">
+            Full-stack projects, interactive interfaces, and practical tools built with care from idea
+            to deploy.
+          </p>
+          <div class="hero-actions" aria-label="Portfolio actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="mailto:tugu@example.com">Email Me</a>
+          </div>
+          <div class="hero-notes" aria-label="Current focus">
+            <span>Web apps</span>
+            <span>APIs</span>
+            <span>Automation</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-strip" aria-label="Portfolio highlights">
+        <div>
+          <strong>6+</strong>
+          <span>Projects shipped</span>
+        </div>
+        <div>
+          <strong>3</strong>
+          <span>Core stacks</span>
+        </div>
+        <div>
+          <strong>100%</strong>
+          <span>Built to iterate</span>
+        </div>
+      </section>
+
+      <section class="section-block" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects</h2>
+          <p>
+            Case studies across web development, interactive interfaces, and practical automation.
+          </p>
+        </div>
+        <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="section-band profile-band" id="experience">
+        <div class="section-heading compact">
+          <p class="eyebrow">About</p>
+          <h2>Developer with a product-minded workflow.</h2>
+        </div>
+        <div class="profile-layout">
+          <p>
+            I like projects where engineering and user experience meet: fast interfaces, clear data,
+            reliable systems, and enough polish that people can actually enjoy using the thing.
+          </p>
+          <div class="skills-panel">
+            <h3>Focus Areas</h3>
+            <ul>
+              <li>Frontend systems and responsive UI</li>
+              <li>Backend APIs and database modeling</li>
+              <li>Automation, deployment, and project documentation</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block contact-section" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Have a project, role, or collaboration in mind?</h2>
+          <p>
+            I am open to software projects, internships, and teams building useful products with care.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:tugu.college@gmail.com">tugu.college@gmail.com</a>
+          <a class="text-link" href="https://github.com/tugu-baterdene" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="text-link" href="https://www.linkedin.com/in/tugu-baterdene/" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; <span id="year"></span> Tugu. Built with HTML, CSS, and JavaScript.</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
