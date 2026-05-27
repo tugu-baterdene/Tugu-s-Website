@@ -1,6 +1,6 @@
-# Tugu's Portfolio Website
+# Tugu Baterdene's Portfolio Website
 
-A dependency-free personal portfolio starter for showcasing software projects, skills, and contact links.
+A dependency-free personal portfolio for showcasing algorithmic projects, database-backed apps, and tools for human connection.
 
 ## Run Locally
 

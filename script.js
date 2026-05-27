@@ -1,38 +1,35 @@
 const projects = [
   {
-    title: "Portfolio Website",
+    title: "Hoos Connected Pairing Platform",
     description:
-      "A responsive personal website for presenting projects, technical focus areas, and contact links in one polished place.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    initial: "P",
+      "A website for Hoos Connected that supports setting up pairings and organizing people into intentional connections.",
+    tags: ["Pairing Logic", "Databases", "Community"],
+    initial: "H",
     color: "linear-gradient(135deg, #0f766e 0%, #18212f 100%)",
     links: [
-      { label: "Live", href: "#" },
-      { label: "Code", href: "#" },
+      { label: "Repo", href: "https://github.com/tugu-baterdene/Hoos-Connected-Pairings" },
     ],
   },
   {
-    title: "Algorithm Visualizer",
+    title: "Roommate Connecting App",
     description:
-      "An interactive learning tool that animates sorting and pathfinding concepts with controls for speed and data size.",
-    tags: ["React", "Data Structures", "UI"],
-    initial: "A",
+      "An app concept for helping people find compatible roommates through preferences, profiles, and structured matching.",
+    tags: ["Matching", "Profiles", "UX"],
+    initial: "R",
     color: "linear-gradient(135deg, #b85b74 0%, #36213e 100%)",
     links: [
-      { label: "Demo", href: "#" },
-      { label: "Repo", href: "#" },
+      { label: "Repo", href: "https://github.com/tugu-baterdene/database_project" },
     ],
   },
   {
-    title: "Task Automation Hub",
+    title: "Charlottesville Ride Connector",
     description:
-      "A small dashboard concept for organizing recurring workflows, status checks, and notes around daily development work.",
-    tags: ["Node.js", "APIs", "Product"],
-    initial: "T",
+      "A website for connecting people with riders in the Charlottesville area, focused on coordination and local access.",
+    tags: ["Location", "Coordination", "Web"],
+    initial: "C",
     color: "linear-gradient(135deg, #c68b31 0%, #264653 100%)",
     links: [
-      { label: "Case Study", href: "#" },
-      { label: "Repo", href: "#" },
+      { label: "Repo", href: "https://github.com/tugu-baterdene/HoosRide" },
     ],
   },
 ];
@@ -48,7 +45,7 @@ function createProjectCard(project) {
   const links = project.links
     .map(
       (link) =>
-        `<a href="${link.href}" ${link.href === "#" ? "" : 'target="_blank" rel="noreferrer"'}>${link.label}</a>`,
+        `<a href="${link.href}" target="_blank" rel="noreferrer">${link.label}</a>`,
     )
     .join("");
 

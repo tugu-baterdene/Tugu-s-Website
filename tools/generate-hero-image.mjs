@@ -129,7 +129,7 @@ header[10] = 0;
 header[11] = 0;
 header[12] = 0;
 
-const output = resolve("assets/portfolio-hero.png");
+const output = resolve("assets/portfolio.png");
 mkdirSync(dirname(output), { recursive: true });
 writeFileSync(
   output,
